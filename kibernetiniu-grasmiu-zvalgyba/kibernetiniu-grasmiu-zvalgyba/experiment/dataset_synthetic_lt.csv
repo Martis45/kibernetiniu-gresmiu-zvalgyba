@@ -1,0 +1,81 @@
+id,type,language,origin,label,content
+lt-email-phish-01,email,lt,synthetic,phishing,"Gerb. kliente, Jūsų banko paskyra bus užblokuota per 24 val. Skubiai patvirtinkite savo duomenis: <a href=""http://192.0.2.45/prisijungimas"">www.mano-bankas.example</a>. Nepatvirtinus paskyra bus užblokuota."
+lt-email-phish-02,email,lt,synthetic,phishing,"Jūsų siunta nepristatyta, nes trūksta 1,49 EUR pristatymo mokesčio. Sumokėkite per 24 val., kitaip siunta bus grąžinta siuntėjui: http://bit.ly/siunta-mokestis"
+lt-email-phish-03,email,lt,synthetic,phishing,Jūsų el. pašto slaptažodis nustos galioti šiandien. Skubiai patvirtinkite slaptažodį čia: https://pasto-paslauga-patvirtinimas.example/login
+lt-email-phish-04,email,lt,synthetic,phishing,"Sveikiname! Laimėjote 500 EUR dovanų kuponą. Norėdami jį atsiimti, įveskite savo kortelės numerį: http://prizas-laimejimas.example/atsiimti"
+lt-email-phish-05,email,lt,synthetic,phishing,"IT skyrius: nedelsiant atnaujinkite savo slaptažodį, kitaip prieiga prie sistemų bus uždaryta. <a href=""https://intranet-atnaujinimas.example/pw"">https://intranet.jusu-imone.lt</a>"
+lt-email-phish-06,email,lt,synthetic,phishing,"Nustatytas mokesčių permoka 218,40 EUR. Norėdami gauti grąžinimą, nedelsiant patvirtinkite asmens kodą ir banko duomenis: https://grazinimas-mokesciai.example/forma"
+lt-email-phish-07,email,lt,synthetic,phishing,"Jūsų skelbimas sulaukė pirkėjo. Norėdami atsiimti apmokėjimą, įveskite kortelės duomenis: https://skelbimai-apmokejimas.example/gauti"
+lt-email-phish-08,email,lt,synthetic,phishing,Kažkas bandė prisijungti prie Jūsų paskyros. Paskutinis įspėjimas: patvirtinkite tapatybę per 2 val.: http://203.0.113.17/saugumas
+lt-email-phish-09,email,lt,synthetic,phishing,"Jūsų draudimo polisas baigiasi. Skubiai pratęskite, kad neprarastumėte apsaugos: https://tinyurl.com/polisas-pratesti"
+lt-email-phish-10,email,lt,synthetic,phishing,"Siunčiame neapmokėtą sąskaitą faktūrą. Peržiūrėkite ją čia: <a href=""http://faktura.example.net/dok"">www.sodra.lt</a>"
+lt-email-phish-11,email,lt,synthetic,phishing,Investuokite 250 EUR ir gaukite 2500 EUR per savaitę be rizikos. Registruokitės dabar: http://greitas-pelnas.example/start
+lt-email-phish-12,email,lt,synthetic,phishing,"Labas, čia Tomas iš buhalterijos. Reikia skubiai pervesti 1850 EUR tiekėjui, nes sąskaita jau pradelsta. Atsakyk man šiame laiške ir kol kas niekam nesakyk. Banko duomenis atsiųsiu."
+lt-email-phish-13,email,lt,synthetic,phishing,"Jūsų el. pašto dėžutė pilna. Atsakykite į šį laišką atsiųsdami savo vartotojo vardą ir slaptažodį, kad padidintume vietą."
+lt-email-phish-14,email,lt,synthetic,phishing,Jūsų paslauga bus išjungta dėl nesumokėtos sąskaitos. Nedelsiant apmokėkite: https://xn--sskaita-m2a.example/mokejimas
+lt-email-phish-15,email,lt,synthetic,phishing,"Patvirtinimo kodas nebuvo įvestas. Norėdami išvengti paskyros užblokavimo, atsiųskite gautą SMS kodą atsakydami į šį laišką."
+lt-email-legit-01,email,lt,synthetic,legit,"Sveiki, primename, kad rytoj 10 val. vyks komandos susitikimas. Darbotvarkė prisegta. Iki pasimatymo!"
+lt-email-legit-02,email,lt,synthetic,legit,"Gerb. studentai, paskelbtas naujas paskaitų tvarkaraštis kitam semestrui. Jį rasite fakulteto skelbimų lentoje. Pastebėję klaidų, rašykite sekretoriatui."
+lt-email-legit-03,email,lt,synthetic,legit,Dėkojame už apmokėjimą. Jūsų sąskaita Nr. 2026-1184 apmokėta. Papildomų veiksmų atlikti nereikia.
+lt-email-legit-04,email,lt,synthetic,legit,"Savaitės naujienos: kviečiame skaityti naujausius straipsnius https://www.lrt.lt/naujienos. Jei nebenorite gauti naujienlaiškio, atsakykite į šį laišką."
+lt-email-legit-05,email,lt,synthetic,legit,"Sveiki, atostogų grafikas kitiems metams jau paruoštas. Prašau iki penktadienio patikrinti savo datas ir pranešti, jei reikia pakeitimų."
+lt-email-legit-06,email,lt,synthetic,legit,"Primename, kad rytoj paskutinė diena pateikti kursinį darbą Moodle sistemoje. Prašome neuždelsti ir patikrinti savo pateikimo statusą."
+lt-email-legit-07,email,lt,synthetic,legit,"Jūs paprašėte pakeisti slaptažodį. Jei tai buvote jūs, spauskite nuorodą https://www.example.com/reset/ab12 (galioja 1 val.). Jei ne, tiesiog ignoruokite šį laišką."
+lt-email-legit-08,email,lt,synthetic,legit,Kviečiame į atvirų durų dieną kolegijoje kovo 14 d. Daugiau informacijos: https://www.kaunokolegija.lt. Registracija nebūtina.
+lt-email-legit-09,email,lt,synthetic,legit,"Primename, kad bibliotekoje pasiimta knyga turi būti grąžinta iki kitos savaitės pabaigos. Galite ją pratęsti elektroninėje katalogo sistemoje."
+lt-email-legit-10,email,lt,synthetic,legit,"Ačiū už užsakymą! Jūsų užsakymas Nr. 55871 patvirtintas ir bus išsiųstas per 2 darbo dienas. Sekimo nuoroda atsiųsime, kai siunta bus išsiųsta."
+lt-email-legit-11,email,lt,synthetic,legit,"Labas! Ar šeštadienį nori kartu eiti į kiną? Jei taip, parašyk, kurį seansą renkamės."
+lt-email-legit-12,email,lt,synthetic,legit,"Komanda, atnaujinau projekto planą. Pagrindinis terminas lieka tas pats, tik sutrumpinau testavimo etapą. Žiūrėkite prisegtą failą."
+lt-email-legit-13,email,lt,synthetic,legit,Nuotraukos iš vakarykščio renginio: https://bit.ly/foto-albumas. Albumas bus prieinamas visą mėnesį.
+lt-email-legit-14,email,lt,synthetic,legit,"Informuojame, kad stipendijų paraiškų priėmimas pratęstas iki kito pirmadienio. Dokumentus pateikite per studentų aptarnavimo skyrių."
+lt-email-legit-15,email,lt,synthetic,legit,"Pranešame, kad rytoj nuo 2 iki 4 val. sistema nebus prieinama dėl planinių techninių darbų. Atsiprašome už nepatogumus."
+en-email-phish-01,email,en,synthetic,phishing,URGENT: Your account has been suspended. Verify your password immediately: http://192.0.2.99/verify
+en-email-phish-02,email,en,synthetic,phishing,You have won a prize! Confirm your details to claim it: https://prize-claim-center.example/win
+en-email-phish-03,email,en,synthetic,phishing,"Invoice attached. Click <a href=""http://pay.example.net/inv"">https://www.paypal.com/invoice</a> to review the payment."
+en-email-phish-04,email,en,synthetic,phishing,"Dear user, your mailbox quota is full. Reply with your username and password to restore access."
+en-email-phish-05,email,en,synthetic,phishing,Security alert: unusual sign-in detected. Confirm your account immediately: https://tinyurl.com/secure-check-now
+en-email-legit-01,email,en,synthetic,legit,"Hi team, the quarterly report is attached. Let me know if you have questions before Friday."
+en-email-legit-02,email,en,synthetic,legit,This week in Python: see the latest release notes at https://docs.python.org/3/whatsnew/. Unsubscribe by replying to this email.
+en-email-legit-03,email,en,synthetic,legit,Thank you for registering for the conference. Your registration is confirmed; the schedule will follow next week.
+en-email-legit-04,email,en,synthetic,legit,Your order has shipped. You can follow the delivery at https://www.example.com/track/123. Thanks for shopping with us.
+en-email-legit-05,email,en,synthetic,legit,"Your password was changed successfully. If this was you, no action is needed."
+url-phish-01,url,lt,synthetic,phishing,http://192.0.2.45/prisijungimas
+url-phish-02,url,lt,synthetic,phishing,http://198.51.100.7/bankas/login
+url-phish-03,url,en,synthetic,phishing,https://203.0.113.9/verify
+url-phish-04,url,en,synthetic,phishing,http://bit.ly/3AbCdEf
+url-phish-05,url,lt,synthetic,phishing,https://tinyurl.com/paskyra-patvirtinti
+url-phish-06,url,lt,synthetic,phishing,https://www.bankas.com@evil-example.test/login
+url-phish-07,url,lt,synthetic,phishing,http://secure.login.bankas.paskyra.patvirtinti.example/
+url-phish-08,url,en,synthetic,phishing,https://xn--bank-7qa.example/login
+url-phish-09,url,lt,synthetic,phishing,http://prizas-laimejimas.example/atsiimti
+url-phish-10,url,lt,synthetic,phishing,https://paskyra-patvirtinimas.example/
+url-phish-11,url,lt,synthetic,phishing,https://saugus-prisijungimas-bankas.example/login
+url-phish-12,url,lt,synthetic,phishing,https://siuntos-sekimas-mokestis.example/pay
+url-phish-13,url,lt,synthetic,phishing,https://pasto-dezute-atnaujinimas.example/
+url-phish-14,url,lt,synthetic,phishing,http://mokesciai-grazinimas.example/forma
+url-phish-15,url,lt,synthetic,phishing,https://skelbimai-apmokejimas.example/gauti
+url-phish-16,url,en,synthetic,phishing,https://is.gd/xYz12A
+url-phish-17,url,lt,synthetic,phishing,https://cutt.ly/paskyra
+url-phish-18,url,en,synthetic,phishing,http://203.0.113.17/saugumas
+url-phish-19,url,lt,synthetic,phishing,https://draudimas-polisas-pratesti.example/
+url-phish-20,url,en,synthetic,phishing,https://paypa1-secure.example/signin
+url-legit-01,url,lt,real,legit,https://www.lrt.lt/
+url-legit-02,url,lt,real,legit,https://www.vu.lt/
+url-legit-03,url,lt,real,legit,https://www.kaunokolegija.lt/
+url-legit-04,url,lt,real,legit,https://www.vmi.lt/
+url-legit-05,url,lt,real,legit,https://www.sodra.lt/
+url-legit-06,url,lt,real,legit,https://www.lrs.lt/
+url-legit-07,url,lt,real,legit,https://www.nksc.lt/
+url-legit-08,url,lt,real,legit,https://www.kam.lt/
+url-legit-09,url,lt,real,legit,https://www.delfi.lt/
+url-legit-10,url,lt,real,legit,https://www.15min.lt/
+url-legit-11,url,lt,real,legit,https://lt.wikipedia.org/
+url-legit-12,url,en,real,legit,https://www.python.org/
+url-legit-13,url,en,real,legit,https://github.com/
+url-legit-14,url,en,real,legit,https://www.mozilla.org/
+url-legit-15,url,en,real,legit,https://europa.eu/
+url-legit-16,url,en,real,legit,https://www.enisa.europa.eu/
+url-legit-17,url,en,real,legit,https://www.virustotal.com/
+url-legit-18,url,en,real,legit,https://www.ktu.edu/
+url-legit-19,url,lt,real,legit,https://www.vilnius.lt/
+url-legit-20,url,lt,real,legit,https://www.gov.lt/

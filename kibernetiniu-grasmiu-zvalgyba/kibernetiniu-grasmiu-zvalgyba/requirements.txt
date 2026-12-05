@@ -1,0 +1,9 @@
+# Testai paleisti Python 3.9 (autoriaus kompiuteris) ir 3.13 (kurimo aplinka).
+# Tikslios versijas galima uzfiksuoti: pip freeze > requirements.lock
+fastapi>=0.110,<1
+uvicorn>=0.30,<1
+httpx>=0.27,<1
+requests>=2.31,<3
+pydantic>=2.5,<3
+scikit-learn>=1.4,<2
+pytest>=8,<10

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grėsmių žvalgyba</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+  textarea, select, button { width: 100%; font-size: 1rem; margin: .4rem 0; padding: .5rem; box-sizing: border-box; }
+  .warn { background: #fff8e1; border: 1px solid #ffe082; padding: .75rem; border-radius: 6px; font-size: .9rem; }
+  #result { margin-top: 1rem; }
+  .level { font-size: 1.4rem; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>Grėsmių žvalgyba</h1>
+<p class="warn" id="privacy">Dėmesio: pateiktas turinys gali būti siunčiamas išorinėms paslaugoms (VirusTotal, dirbtinio
+intelekto modeliui). Nesiųskite asmeninių ar slaptų duomenų. Dirbtinis intelektas gali klysti, todėl rezultatas
+nėra galutinis sprendimas.</p>
+<label for="type">Ką tikrinti</label>
+<select id="type"><option value="url">URL</option><option value="email">El. laiško tekstas</option>
+<option value="script">Skriptas (tik statinė analizė)</option></select>
+<textarea id="content" rows="8" placeholder="Įklijuokite URL arba laiško tekstą"></textarea>
+<button id="go">Analizuoti</button>
+<div id="result" aria-live="polite"></div>
+<script>
+const out = document.getElementById("result");
+function add(tag, text, cls) { const e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; out.appendChild(e); return e; }
+document.getElementById("go").addEventListener("click", async () => {
+  out.textContent = "Analizuojama...";
+  const body = { type: document.getElementById("type").value, content: document.getElementById("content").value, mode: "hybrid" };
+  const resp = await fetch("/api/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await resp.json();
+  out.textContent = "";
+  if (!resp.ok) { add("p", data.detail || "Klaida"); return; }
+  add("p", "Rizikos lygis: " + data.level, "level");
+  add("h3", "Priežastys"); const ul = add("ul", ""); data.reasons.forEach(r => { const li = document.createElement("li"); li.textContent = r; ul.appendChild(li); });
+  add("h3", "Ką daryti"); const ul2 = add("ul", ""); data.actions.forEach(r => { const li = document.createElement("li"); li.textContent = r; ul2.appendChild(li); });
+  if (data.unclear_reasons.length) { add("h3", "Kodėl neaišku"); const u3 = add("ul", ""); data.unclear_reasons.forEach(r => { const li = document.createElement("li"); li.textContent = r; u3.appendChild(li); }); }
+  add("p", data.disclaimer);
+});
+</script>
+</body>
+</html>

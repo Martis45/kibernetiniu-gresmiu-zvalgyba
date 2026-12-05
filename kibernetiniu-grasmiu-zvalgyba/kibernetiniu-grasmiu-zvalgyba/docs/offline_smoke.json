@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "dataset": "experiment/dataset_example.csv",
+    "n_samples": 10,
+    "repeats": 1,
+    "offline_smoke": true,
+    "provider": "ollama",
+    "vt_api_calls": 0
+  },
+  "results": {
+    "A": {
+      "visi": {
+        "runs": 1,
+        "n": 10,
+        "accuracy": {
+          "mean": 0.9,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.8,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 0.8889,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "lt": {
+        "runs": 1,
+        "n": 3,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "en": {
+        "runs": 1,
+        "n": 7,
+        "accuracy": {
+          "mean": 0.8571,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.75,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 0.8571,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "kilmė:synthetic": {
+        "runs": 1,
+        "n": 10,
+        "accuracy": {
+          "mean": 0.9,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.8,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 0.8889,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "median_elapsed_s": 0.0001
+    },
+    "B": {
+      "visi": {
+        "runs": 1,
+        "n": 10,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "lt": {
+        "runs": 1,
+        "n": 3,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "en": {
+        "runs": 1,
+        "n": 7,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "kilmė:synthetic": {
+        "runs": 1,
+        "n": 10,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "median_elapsed_s": 0.0
+    },
+    "C": {
+      "visi": {
+        "runs": 1,
+        "n": 10,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.1,
+          "std": 0.0
+        }
+      },
+      "lt": {
+        "runs": 1,
+        "n": 3,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "en": {
+        "runs": 1,
+        "n": 7,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.1429,
+          "std": 0.0
+        }
+      },
+      "kilmė:synthetic": {
+        "runs": 1,
+        "n": 10,
+        "accuracy": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "fpr": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "unclear_share": {
+          "mean": 0.1,
+          "std": 0.0
+        }
+      },
+      "median_elapsed_s": 0.0
+    }
+  }
+}

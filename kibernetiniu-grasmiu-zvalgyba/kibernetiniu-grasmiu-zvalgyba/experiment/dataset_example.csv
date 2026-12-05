@@ -1,0 +1,11 @@
+id,type,language,origin,label,content
+1,url,en,synthetic,phishing,http://192.0.2.10/login/verify
+2,url,en,synthetic,phishing,http://bit.ly/3xYzAbc
+3,url,lt,synthetic,legit,https://www.example.com/naujienos
+4,url,en,synthetic,legit,https://docs.example.org/guide
+5,email,lt,synthetic,phishing,"Skubiai patvirtinkite savo paskyrą, kitaip ji bus užblokuota. Įveskite slaptažodį: <a href=""http://192.0.2.77/x"">www.mano-bankas.example</a>"
+6,email,lt,synthetic,legit,"Sveiki, primename, kad rytoj 10 val. vyks komandos susitikimas. Darbotvarkė prisegta. Iki pasimatymo!"
+7,email,en,synthetic,phishing,"URGENT: verify your account password immediately at http://bit.ly/reset-now or your account suspended."
+8,email,en,synthetic,legit,"Hi team, the quarterly report is attached. Let me know if you have questions."
+9,script,en,synthetic,phishing,"var a=atob('aHR0cDovL2V4YW1wbGUudGVzdC9wYXlsb2Fk');eval(a);document.write(unescape('%3Cscript%3E'));"
+10,script,en,synthetic,legit,"function add(a,b){return a+b;} console.log(add(1,2));"
